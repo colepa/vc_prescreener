@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+requests
+python-dotenv
+pypdf
+python-pptx
+python-multipart
+openpyxl
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
